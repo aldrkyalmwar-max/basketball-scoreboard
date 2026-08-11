@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: space-around;
+    font-size: 30px;
+    background : #0F172A;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    text-shadow: 0 0 1px whitesmoke;
+}
+#score1,#score2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Digital-7 V7";
+    background: black;
+    height: 250px;
+    width: 250px;
+    color: red;
+    font-size: 125px;
+    border-radius: 12px;
+}
+button{
+    padding:15px 25px;
+    font-family: "Digital-7 V7";
+    border: 2px solid aliceblue;
+    background: #0F172A;
+    color:aliceblue;
+    border-radius: 12px;
+}
+button:hover{
+    border: 2px solid #0F172A;
+    background: aliceblue;
+    color:#0F172A;
+}
